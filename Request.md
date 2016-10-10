@@ -1,18 +1,18 @@
 **HttpRequest** provides several methods for you to obtain data from the HTTP request. The use of a static class was defined by considering each unique and unalterable request.
 
-* [Protocol version](#Protocol-version)
-* [Authent token](#Authent-token)
-* [Content charset](#Content-charset)
-* [Content type](#Content-type)
-* [HTTP method](#HTTP-method)
-* [Scheme](#Sheme)
-* [Host](#Host)
-* [Uri](#Uri)
-* [Remote address](#Remote-address)
-* [Remote port](#Remote-porte)
-* [Fetch GET and POST data](#Fetch-GET-and-POST-data)
-* [Request content](#Request-content)
-* [Verifications](#Verification)
+* [Protocol version](#protocol-version)
+* [Authent token](#authent-token)
+* [Content charset](#content-charset)
+* [Content type](#content-type)
+* [HTTP method](#http-method)
+* [Scheme](#scheme)
+* [Host](#host)
+* [Uri](#uri)
+* [Remote address](#remote-address)
+* [Remote port](#remote-porte)
+* [Fetch GET and POST data](#getch-get-and-post-data)
+* [Request content](#request-content)
+* [Verifications](#verification)
 
 ## Protocol version
 Version of the http protocol.
