@@ -44,3 +44,10 @@ $cloud->Route('home', function(){});
 
 > Note:
 The parameters passed to the callback should be in the order of the markers in the url and can contain a default value.
+
+## Checking routes
+You can check if a route is through the method **RouteExists**.
+
+``` php
+if($Cloud->RouteExists('home')){}
+```
