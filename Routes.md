@@ -49,5 +49,7 @@ The parameters passed to the callback should be in the order of the markers in t
 You can check if a route is through the method **RouteExists**.
 
 ``` php
-if($Cloud->RouteExists('home')){}
+if($Cloud->RouteExists('home')){
+    // Your code
+}
 ```
