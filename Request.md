@@ -29,7 +29,7 @@ string HttpRequest::AuthToken()
 ```
 
 ## Content charset
-Codification of the content of the request.
+Request content codification.
 
 ``` php
 string HttpRequest::ContentCharset()
