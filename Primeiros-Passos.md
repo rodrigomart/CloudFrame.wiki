@@ -36,14 +36,14 @@ use Cloud\Http\HttpRequest;
 use Cloud\Http\HttpResponse;
 ```
 
-Finally we will create the application, the **Cloud** class and our gateway to the application through which we will have access to methods for routing and execution.
+Finalmente vamos criar a aplicação. A classe **Cloud** é nosso gateway para a aplicação por onde iremos acessar os métodos para rotas e execuções.
 
 ``` php
 # CloudFrame
 $cloud = new Cloud();
 ```
 
-The routes are fefinidas through the **Route** method that receives the path of the route and the procedure to be performed for this route. For more information see the documentation routes.
+As rotas são definidas pelo método **Route** que recebe o caminho da rota e o procedimento executado para este caminho. Para mais informações, veja a documentação de rotas.
 
 ``` php
 # Main route
