@@ -12,13 +12,14 @@ $cloud->Route('home', function(){
 });
 ```
 
-## Defining routes
-The routes are defined in the form of string and accept two types of markers _(:any)_ and _(:num)_.
+## Definindo rotas
+As rotas são definidas em formato **string** e aceitam dois tipos de marcadores _(:any)_ e _(:num)_.
 
-* The (:any) marker is used for both texts and for numbers.
-* The (:num) marker is used exclusively to numbers.
+* O marcador _(:any)_ é usado tanto para textos quanto para números.
+* O marcador _(:num)_ é usado exclusivamente para números.
 
 The markers are passed to the callback function as parameters in the same order the url.
+
 
 ``` php
 $cloud->Route('home/(:any)', function($slug){
