@@ -1,8 +1,8 @@
-Aqui você ira encontrar o basico que precisa saber para construir sua aplicação alem de alguns exemplos de facil entendimento.
+Aqui você irá encontrar o basico que precisa saber para construir sua aplicação além de alguns exemplos de fácil entendimento.
 
-# Configuring Apache
+# Configurando Apache
 
-Cloud frame depends on the Apache rewrite module that will redirect all requests to index.php. Here is the .htaccess file.
+O CloudFrame depende do "rewrite module" do Apache que irá redirecionar todas as requisições para o index.php. Aqui está o arquivo .htaccess.
 
 ``` xml
 # CACHE CONTROL
@@ -20,16 +20,16 @@ Cloud frame depends on the Apache rewrite module that will redirect all requests
 </IfModule>
 ```
 
-# Criando o aplicativo
+# Criando a aplicação
 
-O CloudFrame e acompanhado de autoloader simples. Tudo que precisas ser feito e incluilo no index.php para que ele possa carregar todas as classes e funcionalidades necessarias.
+O CloudFrame é acompanhado de um autoloader simples. Tudo que precisa ser feito é incluí-lo no index.php para que ele possa carregar todas as classes e funcionalidades necessárias.
 
 ``` php
 # Autoloader
 require 'autoload';
 ```
 
-Now we can use use to bring the **Cloud**, **HttpRequest** and **HttpResponse** in our script so that it is not necessary to define its namespace every time it is used.
+Agora podemos utilizar as classes **Cloud**, **HttpRequest** e **HttpResponse** em nosso código para que não seja necessário definir estes namespaces toda vez que usarmos.
 
 ``` php
 # Using CLOUD
