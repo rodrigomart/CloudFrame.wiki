@@ -62,7 +62,7 @@ $cloud->Route('home', function(){
 });
 ```
 
-Agora é só executar a aplicação pelo método **Run**.
+Por fim é só executar a aplicação pelo método **Run**.
 
 ``` php
 # Run application
