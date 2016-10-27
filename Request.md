@@ -1,4 +1,4 @@
-**HttpRequest** provides several methods for you to obtain data from the HTTP request. The use of a static class was defined by considering each unique and unalterable request.
+**HttpRequest** fornece vários métodos para que você obtenha dados da requisição HTTP. O uso de uma classe estática foi definido considerando que cada requisição é única e inalterável.
 
 * [Protocol version](#protocol-version)
 * [Authent token](#authent-token)
