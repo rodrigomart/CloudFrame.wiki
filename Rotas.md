@@ -1,11 +1,11 @@
 Creating Routes in CloudFrame and made through the **Route** method. A single route can route can receive diverssos methods of through the **HttpRequest** request.
+A criação de rotas com CloudFrame é feita pelo método **Route**. Uma rota pode receber diversos métodos através de requisições **HttpRequest**.
 
+## Método Route
+O método **Route** aceita dois parâmetros:
 
-## Route method
-**Route** method accepts two parameters.
-
-1. The _route_ parameter is a string that defines a virtual path to a procedure.
-2. The _procedure_ parameter it is a callback created to perform the processing of the request.
+1. O parâmetro _route_ é uma string que define um caminho virtual para o procedimento.
+2. O parâmetro _procedure_ é um **callback** criado para executar o processamento da requisição.
 
 ``` php
 $cloud->Route('home', function(){
