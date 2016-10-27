@@ -42,7 +42,7 @@ $cloud->Route('home', function(){});
 ```
 
 > Note:
-Os parâmetros passados para o **callback** devem estar na ordem dos marcadores na url e podem conter um valor padrão.
+Os parâmetros passados para o **callback** devem estar na ordem dos **marcadores** na **url** e podem conter um valor padrão.
 
 ## Checando rotas
 Você pode checar se uma rota existe pelo método **RouteExists**.
