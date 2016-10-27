@@ -43,7 +43,7 @@ Finalmente vamos criar a aplicação. A classe **Cloud** é nosso gateway para a
 $cloud = new Cloud();
 ```
 
-As rotas são definidas pelo método **Route** que recebe o caminho da rota e o procedimento executado para este caminho. Para mais informações, veja a [documentação de rotas](https://github.com/rodrigomart/CloudFrame/wiki/Routes).
+As rotas são definidas pelo método **Route** que recebe o caminho da rota e o procedimento executado para este caminho. Para mais informações, veja a [documentação de rotas](https://github.com/rodrigomart/CloudFrame/wiki/Rotas).
 
 ``` php
 # Main route
