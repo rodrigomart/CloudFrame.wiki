@@ -16,24 +16,23 @@ $cloud->Route('home', function(){
 As rotas são definidas em formato **string** e aceitam dois tipos de marcadores _(:any)_ e _(:num)_.
 
 * O marcador _(:any)_ é usado tanto para textos quanto para números.
-* O marcador _(:num)_ é usado exclusivamente para números.
+* O marcador _(:num)_ é usado exclusivamente para número.
 
-The markers are passed to the callback function as parameters in the same order the url.
-
+Os marcadores são passados para a função de **callback** como parâmetros na mesma ordem da url.
 
 ``` php
-$cloud->Route('home/(:any)', function($slug){
+$cloud->Route('home/(:any)', function($foo){
   // Your code
 });
 ```
 
-## Callback functions
-CloudFrame can work with four types of procedures.
+## Funções de callback
+O CloudFrame pode trabalhar com quatro tipos de procedimentos:
 
-* Function name in string format.
-* A class is a method in string format. (Here and declared Statica but the method must not be static)
-* An array element containing an object and the method name.
-* A callback function.
+* Nome da **função** em formato string;
+* Uma **classe** e um **método** em formato string. (Aqui é declarada como estática mas o método não deve ser estático);
+* Uma **array** contendo um **objeto** e o nome do **método**;
+* Uma função de **callback**.
 
 ``` php
 $cloud->Route('home', 'function');
