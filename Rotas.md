@@ -8,7 +8,7 @@ O método **Route** aceita dois parâmetros:
 
 ``` php
 $cloud->Route('home', function(){
-  // Your code
+  // Seu código
 });
 ```
 
@@ -22,7 +22,7 @@ Os marcadores são passados para a função de **callback** como parâmetros na 
 
 ``` php
 $cloud->Route('home/(:any)', function($foo){
-  // Your code
+  // Seu código
 });
 ```
 
@@ -49,6 +49,6 @@ Você pode checar se uma rota existe pelo método **RouteExists**.
 
 ``` php
 if($Cloud->RouteExists('home')){
-    // Your code
+    // Seu código
 }
 ```
