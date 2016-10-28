@@ -44,7 +44,7 @@ string HttpRequest::ContentType()
 
 
 ## Method
-Método de requisição HTTP.
+Método da requisição HTTP.
 
 ``` php
 string HttpRequest::Method()
@@ -88,7 +88,7 @@ int HttpRequest::Port()
 ## Obtendo dados de GET e POST
 O **HttpRequest** oferece dois métodos para obter os dados que foram passados por _GET_ e _POST_.
 
-To facilitate in some cases the *Get* and *Post* methods accept that indices are passed along to the field name separated by *:*
+Para facilitar, em alguns casos os métodos *GET* e o *POST* aceitam que índices sejam passados para o nome do campo separado por *:*
 
 #### GET
 ``` php
