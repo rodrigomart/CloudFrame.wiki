@@ -44,6 +44,31 @@ $cloud->Route('home', function(){});
 > Note:
 Os parâmetros passados para o **callback** devem estar na ordem dos **marcadores** na **url** e podem conter um valor padrão.
 
+### Exemplos:
+
+``` php
+/** Func */
+function Func(page=1){
+    // Seu código
+}
+
+/** Foo */
+class Foo {
+    /** Method */
+    public function Bar($page=1){
+        // Seu código
+    }
+}
+
+
+$cloud->Route('foo/bar/(:num)', 'func');
+$cloud->Route('foo/bar/(:num)', 'Foo::Bar');
+$cloud->Route('foo/bar/(:num)', [new Foo, 'Bar']);
+$cloud->Route('foo/bar/(:num)', function($page=1){
+    // Seu código
+});
+```
+
 ## Checando rotas
 Você pode checar se uma rota existe pelo método **RouteExists**.
 
