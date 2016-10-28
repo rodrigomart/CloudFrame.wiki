@@ -100,8 +100,8 @@ mixed HttpRequest::Get(string field)
 mixed HttpRequest::Post(string field)
 ```
 
-## Request content
-Through this method it is possible to obtain the request body content.
+## Content
+Por este método é possível obter o conteúdo do corpo da requisição.
 
 ``` php
 string HttpRequest::Content()
