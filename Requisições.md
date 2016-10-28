@@ -12,7 +12,7 @@
 * [Port](#port)
 * [Obtendo dados de GET e POST](#obtendo-dados-de-get-e-post)
 * [Request content](#request-content)
-* [Verifications](#verification)
+* [Verificações](#verificações)
 
 ## ProtocolVersion
 Retorna a versão do protocolo HTTP.
@@ -107,35 +107,35 @@ Por este método é possível obter o conteúdo do corpo da requisição.
 string HttpRequest::Content()
 ```
 
-## Verifications
-Some verification methods are offered for the type of the request method.
+## Verificações
+Alguns métodos de verificação são oferecidos dependendo do tipo do método da requisição:
 
-#### Check for any GET
+#### Verifica se é GET
 ``` php
 bool HttpRequest::IsGet()
 ```
 
-#### Check for any PUT
+#### Verifica se é PUT
 ``` php
 bool HttpRequest::IsPut()
 ```
 
-#### Check for any PATCH
+#### Verifica se é PATCH
 ``` php
 bool HttpRequest::IsPatch()
 ```
 
-#### Check for any DELETE
+#### Verifica se é DELETE
 ``` php
 bool HttpRequest::IsDelete()
 ```
 
-#### Check for any POST
+#### Verifica se é POST
 ``` php
 bool HttpRequest::IsPost()
 ```
 
-#### Check for any XREQUEST
+#### Verifica se é XREQUEST
 ``` php
 bool HttpRequest::IsXhr()
 ```
