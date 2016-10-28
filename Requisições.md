@@ -28,44 +28,44 @@ Token de autenticação.
 string HttpRequest::AuthToken()
 ```
 
-## Content charset
-Request content codification.
+## ContentCharset
+Codifica o conteúdo da requisição.
 
 ``` php
 string HttpRequest::ContentCharset()
 ```
 
-## Content type
-Type the content of the request.
+## ContentType
+Tipo de conteúdo da requisição.
 
 ``` php
 string HttpRequest::ContentType()
 ```
 
 
-## HTTP method
-HTTP request method.
+## Method
+Método de requisição HTTP.
 
 ``` php
 string HttpRequest::Method()
 ```
 
 ## Scheme
-Communication protocol.
+Protocolo de comunicação.
 
 ``` http
 string HttpRequest::Scheme()
 ```
 
 ## Host
-Server address.
+Endereço do servidor.
 
 ``` php
 string HttpRequest::Host()
 ```
 
-## Uri
-URL path of the data in the array format.
+## Url
+URL de caminho dos dados em formato array.
 
 ``` php
 array HttpRequest::Url()
