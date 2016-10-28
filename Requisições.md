@@ -1,7 +1,7 @@
 **HttpRequest** fornece vários métodos para que você obtenha dados da requisição HTTP.
 
-* [Versão do protocolo](#versão-do-protocolo)
-* [Authent token](#authent-token)
+* [ProtocolVersion](#ProtocolVersion)
+* [AuthToken](#AuthToken)
 * [Content charset](#content-charset)
 * [Content type](#content-type)
 * [HTTP method](#http-method)
@@ -14,15 +14,15 @@
 * [Request content](#request-content)
 * [Verifications](#verification)
 
-## Versão do protocolo
+## ProtocolVersion
 Retorna a versão do protocolo HTTP.
 
 ``` php
 string HttpRequest::ProtocolVersion()
 ```
 
-## Authent token
-Authentication token.
+## AuthToken
+Token de autenticação.
 
 ``` php
 string HttpRequest::AuthToken()
