@@ -50,7 +50,7 @@ $cloud->Route('home', function(){
     $port    = HttpRequest::Port();
 
     # Http response
-    HttpResponse::Header('Content-Type', 'text/plain; charset=UTF-8');
+    HttpResponse::Header('Content-Type', 'text/html; charset=UTF-8');
     HttpResponse::Content(sprintf(
         '<h1>Bem-vindo ao CloudFrame</h1>Your adress: %s:%s',
         $address,
