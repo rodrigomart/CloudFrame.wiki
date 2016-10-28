@@ -1,6 +1,6 @@
-**HttpRequest** fornece vários métodos para que você obtenha dados da requisição HTTP. O uso de uma classe estática foi definido considerando que cada requisição é única e inalterável.
+**HttpRequest** fornece vários métodos para que você obtenha dados da requisição HTTP.
 
-* [Protocol version](#protocol-version)
+* [Versão do protocolo](#versão-do-protocolo)
 * [Authent token](#authent-token)
 * [Content charset](#content-charset)
 * [Content type](#content-type)
@@ -14,8 +14,8 @@
 * [Request content](#request-content)
 * [Verifications](#verification)
 
-## Protocol version
-Version of the http protocol.
+## Versão do protocolo
+Retorna a versão do protocolo HTTP.
 
 ``` php
 string HttpRequest::ProtocolVersion()
