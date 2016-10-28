@@ -64,22 +64,22 @@ Endereço do servidor.
 string HttpRequest::Host()
 ```
 
-## Url
-URL de caminho dos dados em formato array.
+## Uri
+URI de caminho dos dados em formato array.
 
 ``` php
-array HttpRequest::Url()
+array HttpRequest::Uri()
 ```
 
-## Remote address
-Client address.
+## Address
+Endereço do cliente.
 
 ``` php
 string HttpRequest::Address()
 ```
 
-## Remote port
-Client port.
+## Port
+Porta do cliente.
 
 ``` php
 int HttpRequest::Port()
