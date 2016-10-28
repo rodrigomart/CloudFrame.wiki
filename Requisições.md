@@ -85,8 +85,8 @@ Porta do cliente.
 int HttpRequest::Port()
 ```
 
-## Fetch GET and POST data
-The **HttpRequest** offers two methods to get the data that was passed by _GET_ and _POST_.
+## Obtendo dados de GET e POST
+O **HttpRequest** oferece dois métodos para obter os dados que foram passados por _GET_ e _POST_.
 
 To facilitate in some cases the *Get* and *Post* methods accept that indices are passed along to the field name separated by *:*
 
