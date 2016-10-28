@@ -1,7 +1,7 @@
 **HttpRequest** fornece vários métodos para que você obtenha dados da requisição HTTP.
 
-* [ProtocolVersion](#ProtocolVersion)
-* [AuthToken](#AuthToken)
+* [ProtocolVersion](#protocolversion)
+* [AuthToken](#authtoken)
 * [Content charset](#content-charset)
 * [Content type](#content-type)
 * [HTTP method](#http-method)
