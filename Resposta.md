@@ -8,7 +8,7 @@
 * [Reasonphrase](#reasonphrase)
 * [Headers](#headers)
 * [Content](#content)
-* [Verifications](#verifications)
+* [Verificações](#verificações)
 
 ## Status
 Define o código e a frase de status da resposta.
@@ -66,46 +66,46 @@ Por este método, é possível definir e obter o corpo da requisição.
 string HttpResponse::Content(string $data)
 ```
 
-## Verifications
-Some verification methods are offered for the type of the response method.
+## Verificações
+Alguns métodos de verificação são oferecidos para o topo de método de resposta.
 
 #### IsOk
-Check for any OK
+Verifica se é OK
 
 ``` php
 bool HttpResponse::IsOk()
 ```
 
 #### IsEmpty
-Check for any EMPTY
+Verifica se é EMPTY
 
 ``` php
 bool HttpResponse::IsEmpty()
 ```
 
 #### IsInformational
-Check for any INFORMATIONAL
+Verifica se é INFORMATIONAL
 
 ``` php
 bool HttpResponse::IsInformational()
 ```
 
 #### IsRedirect
-Check for any REDIRECT
+Verifica se é REDIRECT
 
 ``` php
 bool HttpResponse::IsRedirect()
 ```
 
 #### IsForbidden
-Check for any FORBIDDEN
+Verifica se é FORBIDDEN
 
 ``` php
 bool HttpResponse::IsForbidden()
 ```
 
 #### IsNotFound
-Check for any NOT FOUND
+Verifica se é NOT FOUND
 
 ``` php
 bool HttpResponse::IsNotFound()
