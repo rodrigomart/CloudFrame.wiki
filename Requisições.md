@@ -4,6 +4,7 @@
 * [AuthToken](#authtoken)
 * [ContentCharset](#contentcharset)
 * [ContentType](#contenttype)
+* [Content](#content)
 * [Method](#method)
 * [Scheme](#scheme)
 * [Host](#host)
@@ -11,7 +12,6 @@
 * [Address](#address)
 * [Port](#port)
 * [Obtendo dados de GET e POST](#obtendo-dados-de-get-e-post)
-* [Content](#content)
 * [Verificações](#verificações)
 
 ## ProtocolVersion
@@ -29,7 +29,7 @@ string HttpRequest::AuthToken()
 ```
 
 ## ContentCharset
-Codifica o conteúdo da requisição.
+Codificação do conteúdo da requisição.
 
 ``` php
 string HttpRequest::ContentCharset()
@@ -42,6 +42,12 @@ Tipo de conteúdo da requisição.
 string HttpRequest::ContentType()
 ```
 
+## Content
+Por este método é possível obter o conteúdo do corpo da requisição.
+
+``` php
+string HttpRequest::Content()
+```
 
 ## Method
 Método da requisição HTTP.
@@ -98,13 +104,6 @@ mixed HttpRequest::Get(string field)
 #### POST
 ``` php
 mixed HttpRequest::Post(string field)
-```
-
-## Content
-Por este método é possível obter o conteúdo do corpo da requisição.
-
-``` php
-string HttpRequest::Content()
 ```
 
 ## Verificações
