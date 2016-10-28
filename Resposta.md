@@ -1,4 +1,4 @@
-**HttpResponse** provides several methods for you to deliver the output to the User. The use of a static class was defined considering each unique and unalterable request.
+**HttpResponse** fornece vários métodos para você enviar a saída de dados para o usuário.
 
 * [Status](#status)
 * [Redirect](#redirect)
@@ -11,28 +11,28 @@
 * [Verifications](#verifications)
 
 ## Status
-Sets the status code and the phrase status.
+Define o código e a frase de status da resposta.
 
 ``` php
 HttpResponse::Status(int code, string $reasonPhrase='')
 ```
 
 ## Redirect
-Create a redirect cabeçario with a specific code.
+Cria um cabeçalho de redirecionamento com o código especificado.
 
 ``` php
 HttpResponse::Redirect(string $url, int $status=null)
 ```
 
 ## Header
-Set http headers.
+Define os cabeçalhos HTTP.
 
 ````php
 HttpResponse::Header(string $name, string $value)
 ````
 
 ## Json
-Through the **Json** method it is possible to define the output _data_ of a json beyond the _status_ code and the _encoding_ used.
+Pelo método **Json** é possível definir a saída de dados em _JSON_ além do código de status e codificação utilizados.
 
 ``` php
 HttpResponse::Json(array $data, int $status, int $encoding)
