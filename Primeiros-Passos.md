@@ -23,14 +23,12 @@ O CloudFrame depende do "rewrite module" do Apache que irá redirecionar todas a
 O CloudFrame é acompanhado de um autoloader simples. Tudo que precisa ser feito é incluí-lo no arquivo index.php para que ele possa carregar todas as classes e funcionalidades necessárias.
 
 ``` php
-# Autoloader
 require 'autoload';
 ```
 
 Agora podemos utilizar as classes **Cloud**, **HttpRequest** e **HttpResponse**.
 
 ``` php
-# Using CLOUD
 use Cloud\Cloud;
 use Cloud\Http\HttpRequest;
 use Cloud\Http\HttpResponse;
@@ -39,7 +37,6 @@ use Cloud\Http\HttpResponse;
 Finalmente vamos criar a aplicação. A classe **Cloud** é nosso gateway para a aplicação por onde iremos acessar os métodos para rotas e execuções.
 
 ``` php
-# CloudFrame
 $cloud = new Cloud();
 ```
 
@@ -55,7 +52,7 @@ $cloud->Route('home', function(){
     # Http response
     HttpResponse::Header('Content-Type', 'text/plain; charset=UTF-8');
     HttpResponse::Content(sprintf(
-        '<h1>Welcome to CloudFrame</h1>Your adress: %s:%s',
+        '<h1>Bem-vindo ao CloudFrame</h1>Your adress: %s:%s',
         $address,
         $port
     ));
@@ -65,6 +62,5 @@ $cloud->Route('home', function(){
 Por fim é só executar a aplicação pelo método **Run**.
 
 ``` php
-# Run application
 $cloud->Run();
 ```
