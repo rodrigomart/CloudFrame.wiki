@@ -4,8 +4,8 @@
 * [Redirect](#redirect)
 * [Header](#header)
 * [Json](#json)
-* [Status code](#status-code)
-* [Reason phrase](#reason-phrase)
+* [StatusCode](#statuscode)
+* [Reasonphrase](#reasonphrase)
 * [Headers](#headers)
 * [Content](#content)
 * [Verifications](#verifications)
@@ -38,29 +38,29 @@ Pelo método **Json** é possível definir a saída de dados em _JSON_ além do 
 HttpResponse::Json(array $data, int $status, int $encoding)
 ```
 
-## Status Code
-Returns the current state code of **HttpResponse**.
+## StatusCode
+Retorna o código de status atual do **HttpResponse**.
 
 ``` php
 int HttpResponse::StatusCode()
 ```
 
-## Reason Phrase
-The **ReasonPhrase** returns this sentence in the state code.
+## ReasonPhrase
+Retorna a frase referente ao código de status atual.
 
 ``` php
 string HttpResponse::ReasonPhrase()
 ```
 
 ## Headers
-The **Headers** method offers a cabeçarios list set for the **HttpResponse**.
+Retorna uma **array** com todos os cabeçalhos definidos para o **HttpResponse**.
 
 ``` http
 array HttpResponse::Headers()
 ```
 
 ## Content
-Through this method, you can set and get the content request body.
+Por este método, é possível definir e obter o corpo da requisição.
 
 ``` php
 string HttpResponse::Content(string $data)
