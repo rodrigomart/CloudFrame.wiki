@@ -2,9 +2,9 @@
 
 * [ProtocolVersion](#protocolversion)
 * [AuthToken](#authtoken)
-* [Content charset](#content-charset)
-* [Content type](#content-type)
-* [HTTP method](#http-method)
+* [ContentCharset](#contentcharset)
+* [ContentType](#contenttype)
+* [Method](#method)
 * [Scheme](#scheme)
 * [Host](#host)
 * [Uri](#uri)
