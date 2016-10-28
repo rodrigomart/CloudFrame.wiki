@@ -11,7 +11,7 @@
 * [Address](#address)
 * [Port](#port)
 * [Obtendo dados de GET e POST](#obtendo-dados-de-get-e-post)
-* [Request content](#request-content)
+* [Content](#content)
 * [Verificações](#verificações)
 
 ## ProtocolVersion
