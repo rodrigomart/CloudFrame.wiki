@@ -1,6 +1,5 @@
 A criação de rotas com CloudFrame é feita pelo método **Route**. Uma rota pode receber diversos métodos através de requisições **HttpRequest**.
 
-
 ## Método Route
 O método **Route** aceita dois parâmetros:
 
