@@ -1,4 +1,4 @@
-# CloudFrame 2
+# CloudFrame 2.0
 CloudFrame é uma pequena estrutura implementada em PHP para web services.
 
 # Licença
