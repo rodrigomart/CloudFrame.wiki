@@ -62,5 +62,3 @@ Exemplo: _routes.php_
 $cloud->Route('welcome/helloworld', 'Welcome@helloworld');
 ```
 No exemplo acima, o usuário acessa o método **helloworld()** dentro da classe/controller **Welcome** através da uri _welcome/helloworld_.
-
-
