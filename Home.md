@@ -1,5 +1,5 @@
-# CloudFrame 2.0
-CloudFrame é uma pequena estrutura implementada em PHP para web services.
+# CloudFrame 2
+CloudFrame 2 é uma pequena estrutura MVC implementada em PHP para web services.
 
 # Licença
 MIT Lisense - Copyright(C) 2016 Rodrigo Martins <rodrigo.matins.071090@gmail.com>
