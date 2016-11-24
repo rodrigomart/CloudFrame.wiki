@@ -1,5 +1,3 @@
-# Estrutura
-
 A estrutura de diretórios do CloudFrame 2 é simples:
 
 ``` php
