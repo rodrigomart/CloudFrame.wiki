@@ -20,9 +20,12 @@ Helpers são conjuntos de funções que auxiliam na execução de tarefas. Quand
 
 Exemplo: _helpers/foo.php_
 ```php
-function bar($hello)
+if (!function_exists('bar'))
 {
-  echo $hello;
+	function bar($hello)
+	{
+		echo $hello;
+	}
 }
 ```
  
