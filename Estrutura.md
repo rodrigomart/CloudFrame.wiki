@@ -9,8 +9,6 @@
 * [libraries](#libraries)
 * [routes](#routes)
 
-# Estrutura
-
 A estrutura de diretórios do CloudFrame 2 é simples:
 
 ``` php
@@ -84,7 +82,7 @@ Aqui você pode organizar as bibliotecas que deseja adicionar à sua aplicação
 _bibliotecas são carregadas utilizando o padrão PSR-4._
 
 # routes
-_/app/routes.php
+_/app/routes.php_
 
 O _routes.php_ é responsável por registrar as rotas de acesso aos métodos dentro de controllers.
 
