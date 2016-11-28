@@ -1,3 +1,15 @@
+* [Estrutura](#Estrutura)
+* [config/autoload.php](#config/autoload.php)
+** [Helpers](#Helpers)
+* [config/database.php](#config/database.php)
+* [controllers](#controllers)
+* [views](#views)
+* [helpers](#helpers)
+* [libraries](#libraries)
+* [routes.php](#routes.php)
+
+# Estrutura
+
 A estrutura de diretórios do CloudFrame 2 é simples:
 
 ``` php
@@ -5,6 +17,7 @@ A estrutura de diretórios do CloudFrame 2 é simples:
 -- config/
    -- autoload.php
    -- database.php
+-- models/
 -- comtrollers/
 -- views/
 -- helpers/
