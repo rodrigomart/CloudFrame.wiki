@@ -1,4 +1,3 @@
-* [Estrutura](#Estrutura)
 * [config](#config)
 	* [autoload](#autoload)
 	* [database](#database)
