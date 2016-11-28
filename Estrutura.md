@@ -31,7 +31,7 @@ A estrutura de diretórios do CloudFrame 2 é simples:
 ## autoload
 _/app/config/autoload.php_
 
-### Helpers.
+### > Helpers
 _/app/config/autoload.php > helper[]_
 
 Helpers são conjuntos de funções que auxiliam na execução de tarefas. Quando um helper é carregado em _/app/config/autoload.php_ suas funções podem ser chamadas de qualquer lugar.
@@ -75,7 +75,7 @@ As Views devem conter um código HTML para mostrar algo melhor formatado para o 
 # helpers
 _/app/helpers/_
 
-Aqui devem ser colocados os helpers utilizados na aplicação. Para que funcionem, é necessário que sejam carregados utilizando o aquivo _config/autoload.php_
+Aqui devem ser colocados os helpers utilizados na aplicação. Para que funcionem, é necessário que sejam carregados utilizando o aquivo _/app/config/autoload.php_
 
 # libraries
 _/app/libraries/_
