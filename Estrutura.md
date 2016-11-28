@@ -3,6 +3,7 @@
 * [-- autoload](#autoload)
 * [-- database](#database)
 * [controllers](#controllers)
+* [models](#models)
 * [views](#views)
 * [helpers](#helpers)
 * [libraries](#libraries)
@@ -35,7 +36,7 @@ _/app/config/autoload.php > helper[]_
 
 Helpers são conjuntos de funções que auxiliam na execução de tarefas. Quando um helper é carregado em _/app/config/autoload.php_ suas funções podem ser chamadas de qualquer lugar.
 
-Carregando o Helper **foo.php**:
+Carregando o helper **foo.php**:
 ```php
 $autoload['helper'] = array("foo");
 ```
@@ -60,6 +61,11 @@ Aqui você pode informar os dados de conexão com o banco de dados _MySQL_.
 _/app/controllers/_
 
 Controllers são as classes cujos métodos serão acessados através de rotas estabelecidas no arquivo _routes.php_
+
+# models
+_/app/models/_
+
+Models são classes que executam tarefas trabalhando com dados.
 
 # views
 _/app/views/_
