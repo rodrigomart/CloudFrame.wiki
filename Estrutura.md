@@ -31,11 +31,16 @@ A estrutura de diretórios do CloudFrame 2 é simples:
 _/app/config/autoload.php_
 
 ### Helpers
-_/app/config/autoload.php > helper.php_
+_/app/config/autoload.php > helper[]_
 
-Helpers são conjuntos de funções que auxiliam na execução de tarefas. Quando um helper é carregado em _config/autoload.php_ suas funções podem ser chamadas de qualquer lugar.
+Helpers são conjuntos de funções que auxiliam na execução de tarefas. Quando um helper é carregado em _/app/config/autoload.php_ suas funções podem ser chamadas de qualquer lugar.
 
-Exemplo: _helpers/foo.php_
+Carregando o Helper **foo.php**:
+```php
+$autoload['helper'] = array("foo");
+```
+
+Exemplo: _/app/helpers/foo.php_
 ```php
 if (!function_exists('bar'))
 {
@@ -46,10 +51,6 @@ if (!function_exists('bar'))
 }
 ```
  
-Carregando o Helper **foo.php**:
-```php
-$autoload['helper'] = array("foo");
-```
 ## database
 _/app/config/database.php_
 
