@@ -54,10 +54,52 @@ _/app/config/database.php_
 
 Aqui você pode informar os dados de conexão com o banco de dados _MySQL_.
 
+Exemplo:
+```php
+$db['host'] = 'localhost';
+$db['port'] = 3306;
+$db['user'] = 'root';
+$db['pass'] = '';
+$db['bank'] = 'mydb';
+```
+
+Também é possivel registrar queries que serão executadas na inicialização.
+
+Exemplo:
+```php
+$db['queries'] = [
+	"SET @@SESSION.TIME_ZONE = '+00:00';"
+];
+```
+
 # controllers
 _/app/controllers/_
 
 Controllers são as classes cujos métodos serão acessados através de rotas estabelecidas no arquivo _routes.php_
+
+Exemplo _/app/controllers/Welcome.php_:
+```php
+namespace App\Controllers;
+
+use Cloud\Controller;
+use Cloud\Libraries\Http\HttpRequest;
+use Cloud\Libraries\Http\HttpResponse;
+
+class Welcome extends Controller
+{
+	public function helloworld()
+	{
+		HttpResponse::Header('Content-Type', 'text/html; charset=UTF-8');
+		
+		$data['Hello'] = 'Olá';
+		$data['World'] = 'Mundo!';
+		$data['msg'] = 'Bem-vindo ao '.$this->getCFName().'!';
+		$data['Version'] = $this->getCFVersion();
+		$data['Path'] = BASE_PATH;
+		echo view('welcome/helloworld.html', $data);
+	}
+}
+```
 
 # models
 _/app/models/_
